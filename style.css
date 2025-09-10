@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+/* General */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  width: 400px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 40px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+/* Screens */
+.screen { display: none; }
+.screen.active { display: block; }
+
+/* Home */
+#username, #category {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+button {
+  background: #2575fc;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover { background: #1a5cd9; }
+
+/* Quiz */
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.progress-bar {
+  width: 100%;
+  background: #ddd;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  height: 8px;
+}
+#progress {
+  height: 8px;
+  background: #2575fc;
+  border-radius: 6px;
+  width: 0%;
+}
+
+.btn-grid {
+  display: grid;
+  gap: 10px;
+  margin: 20px 0;
+}
+.btn-grid button {
+  background: #f4f4f4;
+  color: #333;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+.btn-grid button:hover { background: #eee; }
+
+.correct { background: #28a745 !important; color: white; }
+.wrong { background: #dc3545 !important; color: white; }
+
+/* Result */
+#result-screen h2 {
+  margin-bottom: 15px;
+}

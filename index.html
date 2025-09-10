@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Home Screen -->
+    <div id="home-screen" class="screen active">
+      <h1>Smart Quiz 🎓</h1>
+      <input type="text" id="username" placeholder="Enter your name" />
+      <select id="category">
+        <option value="general">General Knowledge</option>
+        <option value="science">Science</option>
+        <option value="sports">Sports</option>
+      </select>
+      <button id="start-btn">Start Quiz</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="screen">
+      <div class="quiz-header">
+        <span id="question-counter">Question 1 of 5</span>
+        <span id="timer">15s</span>
+      </div>
+      <div class="progress-bar">
+        <div id="progress"></div>
+      </div>
+      <h2 id="question">Question text</h2>
+      <div id="answer-buttons" class="btn-grid"></div>
+      <button id="next-btn" class="next-btn">Next</button>
+    </div>
+
+    <!-- Result Screen -->
+    <div id="result-screen" class="screen">
+      <h2>Quiz Finished 🎉</h2>
+      <p id="result-text"></p>
+      <p id="high-score-text"></p>
+      <button id="restart-btn">Play Again</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
